@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5faff">
+  <meta name="description" content="Tìm hiểu cơ hội hợp tác linh hoạt cùng ShipSam.">
+  <title>Cơ hội hợp tác linh hoạt cùng ShipSam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#10366f;--blue:#0876df;--blue2:#0b58bb;--pale:#eaf4ff;--ink:#182b43;--muted:#52657a;--orange:#d96a0b}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#f7fbff;color:var(--ink);font-family:"Be Vietnam Pro",Arial,sans-serif;line-height:1.55}
+    .page{max-width:1060px;margin:auto;background:#fff;overflow:hidden;box-shadow:0 8px 35px rgba(20,70,130,.07)}
+    .hero{position:relative;display:grid;grid-template-columns:1.08fr .92fr;min-height:440px;padding:26px 5.5% 28px;background:linear-gradient(115deg,#fff 0%,#f2f8ff 62%,#e3f1ff 100%);overflow:hidden}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+    .brand img{width:92px;height:92px;object-fit:contain;display:block}
+    .brand span{font-size:27px;font-weight:800;color:#102f61;letter-spacing:-.7px}
+    h1{font-size:clamp(30px,4.1vw,48px);line-height:1.14;letter-spacing:-1.3px;color:var(--navy);margin:0 0 14px;max-width:590px}
+    .intro{font-size:19px;color:#354b63;max-width:510px;margin:0 0 24px}
+    .benefits{display:flex;gap:12px;max-width:550px}
+    .benefit{flex:1;text-align:center;background:rgba(222,239,255,.7);border-radius:17px;padding:12px 7px 10px;font-size:14px;font-weight:700;color:#183d70}
+    .benefit .ico{display:block;font-size:28px;line-height:1.25;margin-bottom:6px}
+    .hero-photo{position:relative;align-self:stretch;min-height:330px;display:flex;align-items:flex-end;justify-content:center}
+    .hero-photo img{width:100%;height:100%;max-height:410px;object-fit:cover;object-position:center top;border-radius:26px 26px 0 0;mask-image:linear-gradient(to bottom,black 84%,transparent 100%)}
+    .hero-photo .photo-fallback{width:100%;height:100%;min-height:300px;border-radius:28px;background:radial-gradient(circle at 60% 25%,#fff 0 10%,transparent 11%),linear-gradient(145deg,#e8f4ff,#c9e3ff);display:grid;place-items:center;color:#4b7eae;font-size:14px;text-align:center;padding:20px}
+    .section{padding:24px 5.5%}
+    .income{margin:0 4.2%;padding:22px 26px 18px;border:1px solid #cce4ff;border-radius:24px;background:linear-gradient(120deg,#f2f8ff,#e5f2ff)}
+    .section-title{font-size:27px;line-height:1.2;color:var(--navy);font-weight:800;margin:0 0 4px}
+    .sub{margin:0;color:#52657a;font-size:15px}
+    .income-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .income-item{text-align:center;padding:13px 8px;background:rgba(255,255,255,.78);border-radius:16px}
+    .income-item strong{display:block;color:#0758b8;font-size:clamp(22px,3vw,32px);line-height:1.25}
+    .income-item span{font-weight:600;color:#334a63}
+    .notice{font-size:12px;color:#5c6e82;margin:12px 0 0;text-align:center}
+    .join-count{margin:20px 4.2% 6px;padding:15px 20px;border-radius:18px;background:#eaf4ff;display:flex;justify-content:center;align-items:center;gap:12px;text-align:center;color:var(--navy);font-weight:700}
+    .join-count .people{font-size:25px}
+    .join-count strong{background:white;padding:6px 14px;border-radius:12px;color:#0758b8}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding-top:28px;padding-bottom:26px}
+    .two-col>div+div{border-left:1px solid #d5e5f6;padding-left:30px}
+    h2{font-size:24px;color:var(--navy);margin:0 0 14px;line-height:1.25}
+    .checks,.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+    .checks li{display:flex;gap:10px;align-items:flex-start}
+    .check{color:#20ad70;font-weight:800}
+    .steps{counter-reset:step}
+    .steps li{counter-increment:step;display:flex;align-items:flex-start;gap:12px}
+    .steps li:before{content:counter(step);flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#1a9cf4,#0757c2);color:white;font-weight:800}
+    .faq{padding-top:14px}
+    .faq details{border:1px solid #dceafa;border-radius:14px;padding:14px 16px;margin:10px 0;background:#fbfdff}
+    .faq summary{cursor:pointer;color:var(--navy);font-weight:700}
+    .faq p{margin:10px 0 0;color:#53677d;font-size:14px}
+    .cta-wrap{padding:10px 8% 28px}
+    .cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;padding:19px 22px;border-radius:999px;background:linear-gradient(100deg,#1389ec,#0757bd);box-shadow:0 8px 18px rgba(0,91,190,.2);color:#fff;text-decoration:none;font-size:clamp(20px,3vw,29px);font-weight:800;text-align:center}
+    .cta:focus-visible,.copy:focus-visible{outline:3px solid #ffb347;outline-offset:3px}
+    .support{margin:0 4.2% 22px;padding:19px 20px;border:1px solid #ffd99e;border-radius:20px;background:#fff8ec;display:grid;grid-template-columns:65px 1fr;gap:15px;align-items:center}
+    .support-icon{font-size:42px;text-align:center}
+    .support h2{color:var(--orange);font-size:21px;margin:0 0 5px}
+    .support p{margin:0;color:#4a5360;font-size:14px}
+    .contacts{padding-top:0}
+    .contacts h2{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+    .contact-row{display:flex;align-items:center;gap:14px;padding:11px 14px;background:#eaf4ff;border-radius:15px;margin:10px 0}
+    .tg-dot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#168bd8;color:white;font-weight:800;flex:0 0 auto}
+    .handle{font-size:18px;font-weight:800;color:#12376f;flex:1;overflow-wrap:anywhere}
+    .copy{border:0;background:#fff;color:#0758b8;border-radius:999px;padding:9px 15px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+    .copy-status{min-height:22px;color:#16834e;font-size:13px;margin:5px 0 0}
+    footer{text-align:center;color:#7b8ca0;font-size:12px;padding:18px;border-top:1px solid #edf3fa}
+    @media(max-width:720px){
+      .hero{grid-template-columns:1fr;padding:20px 5% 18px;min-height:0}
+      .brand{margin-bottom:16px}.brand img{width:48px;height:48px}.brand span{font-size:24px}
+      h1{font-size:32px}.intro{font-size:16px;margin-bottom:17px}
+      .hero-photo{min-height:230px;margin-top:18px}
+      .hero-photo img{max-height:300px;object-position:center 35%}
+      .benefits{gap:7px}.benefit{font-size:12px;padding:10px 4px}.benefit .ico{font-size:24px}
+      .section{padding:20px 5%}.income{margin:0 4%;padding:18px 14px}
+      .section-title{font-size:23px}.income-grid{gap:7px}.income-item{padding:12px 4px}.income-item strong{font-size:20px}.income-item span{font-size:12px}
+      .join-count{margin:15px 4%;font-size:13px;gap:8px;padding:13px 10px}.join-count strong{padding:5px 8px}
+      .two-col{grid-template-columns:1fr;gap:23px;padding-top:20px}
+      .two-col>div+div{border-left:0;border-top:1px solid #d5e5f6;padding:20px 0 0}
+      h2{font-size:21px}.cta-wrap{padding:4px 5% 22px}.cta{font-size:20px;padding:17px 12px}
+      .support{margin:0 4% 20px;padding:15px 13px;grid-template-columns:44px 1fr;gap:10px}.support-icon{font-size:30px}.support h2{font-size:18px}.support p{font-size:13px}
+      .contacts{padding-top:0}.contact-row{gap:9px;padding:9px}.tg-dot{width:32px;height:32px}.handle{font-size:15px}.copy{font-size:12px;padding:8px 10px}
+    }
+  </style>
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','2070298850334406');
+    fbq('track','PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2070298850334406&ev=PageView&noscript=1"
+    alt=""></noscript>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div>
+      <div class="brand">
+        <img src="assets/shipsam-logo.png" alt="ShipSam logo" style="width:92px;height:92px;object-fit:contain">
+      </div>
+      <h1>Cơ hội hợp tác linh hoạt cùng ShipSam</h1>
+      <p class="intro">Tận dụng thời gian rảnh, tăng thêm thu nhập một cách đơn giản.</p>
+      <div class="benefits">
+        <div class="benefit"><span class="ico">▦</span>Linh hoạt<br>thời gian</div>
+        <div class="benefit"><span class="ico">▱</span>Được<br>hướng dẫn</div>
+        <div class="benefit"><span class="ico">♢</span>Không yêu cầu<br>kinh nghiệm</div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/hero-woman.webp" alt="Người phụ nữ sử dụng điện thoại" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="photo-fallback" style="display:none">ShipSam<br>Cơ hội hợp tác linh hoạt</div>
+    </div>
+  </header>
+
+  <section class="income" aria-labelledby="income-title">
+    <h2 class="section-title" id="income-title">Thu nhập tham khảo</h2>
+    <p class="sub">Mức thu nhập tham khảo theo thời gian tham gia mỗi ngày (đơn vị: VND)</p>
+    <div class="income-grid">
+      <div class="income-item"><strong>300.000+</strong><span>1 giờ/ngày</span></div>
+      <div class="income-item"><strong>600.000+</strong><span>2 giờ/ngày</span></div>
+      <div class="income-item"><strong>1.200.000+</strong><span>3 giờ/ngày</span></div>
+    </div>
+    <p class="notice">Lưu ý: Đây là mức thu nhập tham khảo, không phải cam kết. Vui lòng xác minh số liệu thực tế trước khi công bố.</p>
+  </section>
+
+  <div class="join-count">
+    <span class="people">♟</span>
+    <span>Số người tham gia tại Việt Nam:</span>
+    <strong>Sẽ cập nhật</strong>
+  </div>
+
+  <section class="section two-col">
+    <div>
+      <h2>Điều kiện tham gia</h2>
+      <ul class="checks">
+        <li><span class="check">●</span><span>Từ 22 tuổi trở lên</span></li>
+        <li><span class="check">●</span><span>Có điện thoại hoặc máy tính</span></li>
+        <li><span class="check">●</span><span>Có thể sắp xếp thời gian linh hoạt</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Quy trình tham gia đơn giản</h2>
+      <ol class="steps">
+        <li>Liên hệ với chúng tôi qua Telegram</li>
+        <li>Nhận thông tin và hướng dẫn chi tiết</li>
+        <li>Tìm hiểu và bắt đầu tham gia</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section faq">
+    <h2>Câu hỏi thường gặp</h2>
+    <details><summary>Tôi chưa có kinh nghiệm, có thể tham gia không?</summary><p>Có. Bạn sẽ được hướng dẫn các thông tin cần thiết trước khi bắt đầu.</p></details>
+    <details><summary>Mỗi ngày cần dành bao nhiêu thời gian?</summary><p>Thời gian tham gia linh hoạt, bạn có thể chủ động sắp xếp theo lịch trình của mình.</p></details>
+    <details><summary>Thu nhập được tính như thế nào?</summary><p>Mức thu nhập phụ thuộc vào thời gian tham gia và kết quả thực tế. Vui lòng liên hệ để biết thêm chi tiết.</p></details>
+    <details><summary>Làm thế nào để bắt đầu?</summary><p>Nhấn nút liên hệ bên dưới để kết nối với chúng tôi qua Telegram và nhận thêm thông tin.</p></details>
+  </section>
+
+  <div class="cta-wrap">
+    <a class="cta" id="main-cta" href="https://fast.gkws.top/H8zbvD" rel="noopener">
+      <span aria-hidden="true">➤</span> Liên hệ qua TG ngay <span aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <section class="support">
+    <div class="support-icon" aria-hidden="true">🎧</div>
+    <div>
+      <h2>Không liên hệ được qua nút trên?</h2>
+      <p>Nếu bạn đã nhấn nút liên hệ nhưng chưa thể kết nối với nhân viên hỗ trợ, vui lòng sao chép một trong các ID Telegram dự phòng bên dưới và tìm kiếm trực tiếp trên Telegram để liên hệ với chúng tôi.</p>
+    </div>
+  </section>
+
+  <section class="section contacts">
+    <h2>☎ Liên hệ dự phòng</h2>
+    <div id="contact-list" aria-live="polite">
+      <div class="contact-row"><span class="tg-dot">➤</span><span class="handle">@ShipSam4110</span><button class="copy" data-id="@ShipSam4110">Sao chép</button></div>
+      <div class="contact-row"><span class="tg-dot">➤</span><span class="handle">@ShipSam6904</span><button class="copy" data-id="@ShipSam6904">Sao chép</button></div>
+      <div class="contact-row"><span class="tg-dot">➤</span><span class="handle">@ShipSam8603</span><button class="copy" data-id="@ShipSam8603">Sao chép</button></div>
+    </div>
+    <p class="copy-status" id="copy-status" role="status"></p>
+  </section>
+  <footer>
+    <img src="assets/shipsam-logo.png" alt="ShipSam" style="width:54px;height:54px;object-fit:contain;vertical-align:middle">
+  </footer>
+</main>
+
+<script>
+  // Contact is counted once per page load, whether the visitor clicks the main CTA
+  // or copies a backup Telegram ID. A new page load can count a new Contact.
+  let contactTrackedThisPage = false;
+  function trackContactOnce() {
+    if (contactTrackedThisPage) return;
+    contactTrackedThisPage = true;
+    if (typeof window.fbq === "function") {
+      window.fbq("track", "Contact");
+    }
+  }
+
+  document.getElementById("main-cta").addEventListener("click", function(event) {
+    event.preventDefault();
+    const destination = this.href;
+    trackContactOnce();
+    // Give the Pixel a short opportunity to send before navigating.
+    setTimeout(() => { window.location.href = destination; }, 250);
+  });
+
+  async function copyText(value) {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(value);
+      return true;
+    }
+    const field = document.createElement("textarea");
+    field.value = value;
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+    const ok = document.execCommand("copy");
+    field.remove();
+    return ok;
+  }
+
+  document.getElementById("contact-list").addEventListener("click", async function(event) {
+    const button = event.target.closest("button[data-id]");
+    if (!button) return;
+    const id = button.dataset.id;
+    try {
+      const ok = await copyText(id);
+      if (!ok) throw new Error("Copy failed");
+      trackContactOnce();
+      document.getElementById("copy-status").textContent = "Đã sao chép ID Telegram!";
+      button.textContent = "Đã sao chép";
+      setTimeout(() => { button.textContent = "Sao chép"; }, 1800);
+    } catch (err) {
+      document.getElementById("copy-status").textContent = "Không thể tự động sao chép. Vui lòng chọn và sao chép ID: " + id;
+    }
+  });
+
+  // Load backup IDs from contacts.json so you can update them without editing this page.
+  fetch("contacts.json?v=" + Date.now(), {cache:"no-store"})
+    .then(response => { if (!response.ok) throw new Error("contacts.json unavailable"); return response.json(); })
+    .then(data => {
+      if (!Array.isArray(data.contacts)) return;
+      const list = document.getElementById("contact-list");
+      list.innerHTML = "";
+      data.contacts.filter(item => item && item.enabled !== false && typeof item.id === "string")
+        .forEach(item => {
+          const id = item.id.trim();
+          if (!/^@[A-Za-z0-9_]{5,32}$/.test(id)) return;
+          const row = document.createElement("div");
+          row.className = "contact-row";
+          const icon = document.createElement("span"); icon.className = "tg-dot"; icon.textContent = "➤";
+          const handle = document.createElement("span"); handle.className = "handle"; handle.textContent = id;
+          const button = document.createElement("button"); button.className = "copy"; button.dataset.id = id; button.textContent = "Sao chép";
+          row.append(icon, handle, button); list.appendChild(row);
+        });
+    })
+    .catch(() => {/* Keep the three built-in IDs if config cannot load. */});
+</script>
+</body>
+</html>

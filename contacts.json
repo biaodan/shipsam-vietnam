@@ -1,0 +1,16 @@
+{
+  "contacts": [
+    {
+      "id": "@ShipSam4110",
+      "enabled": true
+    },
+    {
+      "id": "@ShipSam6904",
+      "enabled": true
+    },
+    {
+      "id": "@ShipSam8603",
+      "enabled": true
+    }
+  ]
+}
